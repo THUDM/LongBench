@@ -61,7 +61,7 @@ def extract_answer(response):
     if match:
         return match.group(1)
     else:
-        match = re.search(r'The correct answer is ([A-D])', response)
+        match = re.search(r'The correct answer is ([A-D])\b', response)
         if match:
             return match.group(1)
         else:
